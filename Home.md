@@ -8,6 +8,7 @@ functional:
 
 non-functional:
 * comments!!!
+* use case descriptions
 * make sure use cases and class diagrams match code.
 * A few more products and a few more transactions
 
